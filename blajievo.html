@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8;" >
+        <meta name="description" content="Изоставени училища">
+        <meta name="keywords" content="Училища, изоставени, образование, обучение, ученици, учители">
+        <meta name="author" content="Teodor Hadzhiyski, Dimitar Tagarev">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link type="text/css" REL="stylesheet" href="style.css">
+        <link type="text/css" REL="stylesheet" href="blajievo.css">
+        <title>izostaveni ychilishta/blajievo</title>
+    </head>
+    <body>
+        <header>
+            <div id="headerPicture">
+                <div id="slider">
+                    <figure>
+                        <img src="pirin.jpg" width="300" height="300">
+                        <img src="pirin00.jpg" width="300" height="300">
+                        <img src="pirin01.jpg" width="300" height="300">
+                        <img src="pirin02.jpg" width="300" height="300">
+                        <img src="pirin03.jpg" width="300" height="300">
+                    </figure>
+                </div>
+            </div>
+            <div id="headerPictureFont">
+                <div id="slider">
+                    <figure>
+                        <img src="pirin.jpg" height="480">
+                        <img src="pirin00.jpg" height="480">
+                        <img src="pirin01.jpg" height="480">
+                        <img src="pirin02.jpg" height="480">
+                        <img src="pirin03.jpg" height="480">
+                    </figure>
+                </div>
+            </div>
+            <div id= "navContainer"class="navContainer">
+                <div id="navBar">
+                    <div id="navButton" onclick="location.href='index.html'"><a href="javascript:void(0)">Начало</a></div>
+                    <div id="navButton" onclick="location.href='blajievo.html'" class="onPageButton"><a href="javascript:void(0)">Национален Парк Пирин</a></div>
+                    <div id="navButton" onclick="location.href='mursalevo.html'"><a href="javascript:void(0)">Национален парк Рила</a></div>
+                    <div id="navButton" onclick="location.href='buranovo.html'"><a href="javascript:void(0)">Национален парк Централен Балкан</a></div>
+                </div>
+            </div>                        
+        </header>
+        <main id="mainPaddingAdd">
+            
+            <h1>Национален Парк Пирин</h1>
+            <table style="width: 100%;">
+                <tr>
+                  <td> 
+                    <p id="text1"> Национален парк „Пирин“ се намира в югозападна България в Пирин планина и обхваща площ от около 40 000 хектара при надморска височина от 
+					1 008 м до 2 914 м. Той е създаден през 1962 г. за опазване на уникалните природни територии и е включен в Списъка на световното природно наследство на 
+					ЮНЕСКО още през 1983 г. заради изключителната си природна стойност. Паркът е разположен в седем общини в област Благоевград: Разлог, Банско, Гоце Делчев, Сандански, Струмяни, Кресна и Симитли.  
+                    </p>
+                    </td>                
+                    <td><img src="pirin07.jpg" width="300" style="padding-left: 30px;"></td>
+                </tr>
+            </table>
+            <br><br><br>
+            <h1>Природни особености</h1>
+            <br><br>
+            <table style="width: 100%;">
+                    <tr>
+                        <td id="materialnaBazaHolder">
+                            <div id="materialnaBaza">
+                                <h2></h2>
+                                <p> Национален парк „Пирин“ се отличава с изключително разнообразни и добре запазени природни особености. Релефът на планината има ясно изразен алпийски характер – високи и остри върхове, дълбоки циркуси, стръмни склонове и тесни била.
+								Най-високият връх е Вихрен (2914 м), изграден предимно от мрамор, което придава характерния му светъл облик. Голяма част от съвременния релеф е оформена от древни ледници, които са оставили след себе си морени и множество ледникови езера.
+								На територията на парка се намират около 118 ледникови езера, разположени основно между 2000 и 2500 метра надморска височина. Сред най-известните са Тевно езеро и групата на Поповите езера. Тези езера се отличават с кристално чиста вода и
+								живописна високопланинска среда.
+								</p>
+                            </div>
+                        </td>
+                        <td><img src="pirin08.jpg" width="300" height="400"></td>
+                        <td><img src="pirin09.jpg" width="300" height="400"></td>
+                    </tr>
+            </table>
+            <br><br><br><br>
+            <table id="tablePictures">
+                <tr>
+                    <td><img src="pirin10.jpg" width="400" height="400"></td>
+                    <td><img src="pirin11.jpg" width="400" height="400"></td>
+                    <td><img src="pirin12.jpg" width="400" height="400"></td>
+                </tr>
+            </table>
+            <br><br><br><br>
+            <h2 id="text1"> Защита и управлени</h2>
+            <p id="text1">Национален парк „Пирин“ е строго защитена територия с национално и международно значение. Паркът е обявен през 1962 г., а през 1983 г. 
+			е включен в Списъка на световното природно наследство на ЮНЕСКО поради изключителното си биоразнообразие и добре запазени екосистеми.Управлението на парка се осъществява от Дирекция 
+			„Национален парк Пирин“ към Министерството на околната среда и водите. Основната ѝ цел е опазване на природните ресурси, биологичното разнообразие и ландшафта, както и контрол върху човешката дейност в границите на парка.  
+            </p>
+        </main>
+        <div class="mainBackground" style="margin-top: -1240px; height: 1275px;">
+        </div>
+    <script>
+            window.onscroll = function() {myFunction()};
+            
+            var navContainer = document.getElementById("navContainer");
+            var sticky = navContainer.offsetTop;
+            var mainPaddingAdd = document.getElementById("mainPaddingAdd");
+            
+            function myFunction() {
+              if (window.pageYOffset >= sticky) {
+                navContainer.classList.add("sticky");
+                mainPaddingAdd.classList.add("mainPaddingAdd");
+              }
+              else {
+                navContainer.classList.remove("sticky");
+                mainPaddingAdd.classList.remove("mainPaddingAdd");
+                }
+            }
+    </script>
+        <footer>
+            <strong>Национални паркове</strong> <br>
+            <strong> &copy; Александьр Янков</strong>
+        </footer>
+    </body>
+</html>
